@@ -23,3 +23,11 @@ pnpm-debug.log*
 
 # Testing
 coverage/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Spring Boot configuration containing credentials
+application-local.properties
